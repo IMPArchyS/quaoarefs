@@ -1,0 +1,17 @@
+site_name: QuaoaRefs
+site_url: https://imparchys.github.io/quaoarefs
+
+nav:
+    - Home: index.md
+    - HowTo: howto.md
+theme:
+    name: material
+markdown_extensions:
+markdown_extensions:
+    - attr_list
+    - pymdownx.emoji:
+        emoji_index: !!python/name:material.extensions.emoji.twemoji
+        emoji_generator: !!python/name:material.extensions.emoji.to_svg
+    - toc:
+        permalink: false
+        toc_depth: 2
