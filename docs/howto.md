@@ -1,5 +1,11 @@
+---
+hide:
+  - footer
+---
+
 # HowTo MkDocs
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+MKdocs documentation [mkdocs.org](https://www.mkdocs.org).<br>
+Material documentation [squidfunk.github.io/mkdocs-material](hthttps://squidfunk.github.io/mkdocs-material/).
 
 ## Commands
 

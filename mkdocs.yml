@@ -1,17 +1,64 @@
 site_name: QuaoaRefs
 site_url: https://imparchys.github.io/quaoarefs
 
+copyright: Copyright &copy; 2026 ArchyS
 nav:
-    - Home: index.md
-    - HowTo: howto.md
+  - Home: index.md
+  - HowTo: howto.md
 theme:
     name: material
+    features:
+      - navigation.footer
+    logo: assets/logo.png
+    favicon: assets/favicon.ico
+    font:
+      text: DM Sans
+      code: JetBrains Mono
+    palette: 
+        - media: "(prefers-color-scheme: light)"
+          scheme: default
+          primary: cyan
+          accent: teal
+          toggle: 
+            icon: material/weather-sunny
+            name: Dark Mode
+        - media: "(prefers-color-scheme: dark)"
+          scheme: slate
+          primary: cyan
+          accent: teal
+          toggle: 
+            icon: material/weather-night
+            name: Light Mode
 markdown_extensions:
-markdown_extensions:
-    - attr_list
-    - pymdownx.emoji:
-        emoji_index: !!python/name:material.extensions.emoji.twemoji
-        emoji_generator: !!python/name:material.extensions.emoji.to_svg
-    - toc:
-        permalink: false
-        toc_depth: 2
+  - attr_list
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - tables
+  - admonition
+  - pymdownx.details
+  - md_in_html
+  - pymdownx.blocks.caption
+  - def_list
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tabbed:
+      alternate_style: true
+extra:
+  generator: false
+  social:
+    - icon: simple/github
+      link: https://github.com/IMPArchyS
+      name: Github
