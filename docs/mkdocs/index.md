@@ -1,17 +1,18 @@
 ---
 hide:
-  - footer
+    - footer
 ---
 
 # HowTo MkDocs
+
 MKdocs documentation [mkdocs.org](https://www.mkdocs.org).<br>
-Material documentation [squidfunk.github.io/mkdocs-material](hthttps://squidfunk.github.io/mkdocs-material/).
+Material documentation [squidfunk.github.io/mkdocs-material](https://squidfunk.github.io/mkdocs-material/).
 
 ## Commands
 
-* `mkdocs serve --livereload` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs gh-deploy ` - deploy to gh pages
+- `mkdocs serve --livereload` - Start the live-reloading docs server.
+- `mkdocs build` - Build the documentation site.
+- `mkdocs gh-deploy ` - deploy to gh pages
 
 ## Project layout
 

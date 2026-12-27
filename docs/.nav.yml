@@ -1,0 +1,7 @@
+nav:
+    - Home: index.md
+    - mkdocs
+    - programming
+    # any new top-level folder/page is appended automatically
+    - glob: "*"
+      ignore_no_matches: true
