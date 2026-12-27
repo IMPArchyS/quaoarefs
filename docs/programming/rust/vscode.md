@@ -1,9 +1,10 @@
 ---
+icon: octicons/vscode-16
 hide:
     - footer
 ---
 
-# VSCode
+# :octicons-vscode-16: VSCode { .blue }
 
 #### launch.json
 

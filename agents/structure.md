@@ -9,7 +9,7 @@
 | Material for MkDocs 9.7 | Theme, search, icons, light/dark mode |
 | `mkdocs-awesome-nav` | Builds the sidebar from folders |
 
-There is no custom CSS, JavaScript, template override, CI or test suite.
+Custom CSS is one small file, `docs/assets/stylesheets/extra.css`. `overrides/` holds only custom icons, no templates. There is no JavaScript, CI or test suite.
 
 ## Layout
 
@@ -18,11 +18,13 @@ mkdocs.yml              site config: theme, plugins, Markdown extensions
 docs/                   everything published
     .nav.yml            order of the top level
     index.md            home page
-    assets/             logo and favicon
+    assets/             logo, favicon, stylesheets/extra.css
     mkdocs/             single page: MkDocs commands and links
     programming/        one folder per language
         index.md
         rust/           index, basics (empty), cargo, vscode
+overrides/              theme custom_dir, not published as files
+    .icons/custom/      the user's own SVG icons, see conventions.md
 AGENTS.md, CLAUDE.md    agent instructions (CLAUDE.md only imports AGENTS.md)
 agents/                 agent context, not published
 .claude/agents/         Claude Code subagents: docs-stylist (visuals, theme dependencies, site config)

@@ -1,10 +1,13 @@
 ---
+icon: simple/rust
 hide:
     - footer
 ---
 
-# Rust
+# :simple-rust: Rust { .brown }
 
-[Cargo](cargo.md)<br>
-[VSCode](vscode.md)<br>
-[Basics](basics.md)<br>
+<strong> :material-code-braces: [Basics](basics.md)</strong>
+
+<strong> :material-package-variant-closed: [Cargo](cargo.md)</strong>
+
+<strong> :octicons-vscode-16: [VSCode](vscode.md)</strong>

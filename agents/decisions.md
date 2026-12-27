@@ -17,6 +17,8 @@ So stability and plain files matter more here than features. Avoid changes that 
 | Sidebar generated from folders | New languages appear without editing config |
 | Sections open a page when clicked, and can still fold | Requested by the user |
 | MkDocs section is one `index.md` | It is a single page, so folding only added a click |
+| Icons use Material's shortcodes and `icon:` front matter, with custom SVGs in `overrides/.icons/custom/` | Requested by the user, like Notion's icons. One folder serves both uses, without a plugin |
+| Code uses Tokyo Night (Light and Storm) through Material's CSS variables, with blocks 2px smaller than the default | Requested by the user. Storm, because the darker Night background almost matches the page. The `program` line in `rust/vscode.md` must fit without scrolling on desktop |
 | `agents/` sits outside `docs/` | Keeps it off the published site |
 
 ## Future of the stack

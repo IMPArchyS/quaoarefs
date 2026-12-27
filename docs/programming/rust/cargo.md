@@ -1,9 +1,10 @@
 ---
+icon: material/package-variant-closed
 hide:
     - footer
 ---
 
-# Cargo
+# :material-package-variant-closed: Cargo { .brown }
 
 `cargo new <proj_name>` - create cargo project with `<proj_name>`
 
