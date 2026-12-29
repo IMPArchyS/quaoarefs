@@ -26,16 +26,26 @@
     --heading-pink: #b53d7d;
     --heading-red: #c43c37;
     /* The theme colors are too pale on white, so darken them. */
-    --heading-primary: color-mix(in srgb, var(--md-primary-fg-color) 60%, black);
-    --heading-secondary: color-mix(in srgb, var(--md-accent-fg-color) 60%, black);
+    --heading-primary: color-mix(
+        in srgb,
+        var(--md-primary-fg-color) 60%,
+        black
+    );
+    --heading-secondary: color-mix(
+        in srgb,
+        var(--md-accent-fg-color) 60%,
+        black
+    );
 }
 
 [data-md-color-scheme="slate"] {
     --heading-gray: #a3a3a3;
     --heading-brown: #c49079;
+    --heading-lbrown: #e7aa8f;
     --heading-orange: #e08a4a;
     --heading-yellow: #dcb04e;
     --heading-green: #5fb384;
+    --heading-lgreen: #7decad;
     --heading-blue: #6f9fe0;
     --heading-purple: #b389e0;
     --heading-pink: #e077ac;
@@ -45,17 +55,45 @@
 }
 
 .md-typeset :is(h1, h2, h3, h4, h5, h6) {
-    &.gray { color: var(--heading-gray); }
-    &.brown { color: var(--heading-brown); }
-    &.orange { color: var(--heading-orange); }
-    &.yellow { color: var(--heading-yellow); }
-    &.green { color: var(--heading-green); }
-    &.blue { color: var(--heading-blue); }
-    &.purple { color: var(--heading-purple); }
-    &.pink { color: var(--heading-pink); }
-    &.red { color: var(--heading-red); }
-    &.primary { color: var(--heading-primary); }
-    &.secondary { color: var(--heading-secondary); }
+    &.gray {
+        color: var(--heading-gray);
+    }
+    &.brown {
+        color: var(--heading-brown);
+    }
+    &.lbrown {
+        color: var(--heading-lbrown);
+    }
+    &.orange {
+        color: var(--heading-orange);
+    }
+    &.yellow {
+        color: var(--heading-yellow);
+    }
+    &.green {
+        color: var(--heading-green);
+    }
+    &.lgreen {
+        color: var(--heading-lgreen);
+    }
+    &.blue {
+        color: var(--heading-blue);
+    }
+    &.purple {
+        color: var(--heading-purple);
+    }
+    &.pink {
+        color: var(--heading-pink);
+    }
+    &.red {
+        color: var(--heading-red);
+    }
+    &.primary {
+        color: var(--heading-primary);
+    }
+    &.secondary {
+        color: var(--heading-secondary);
+    }
 }
 
 /* Code colors: Tokyo Night Light, and Tokyo Night Storm in dark mode.

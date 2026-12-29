@@ -4,7 +4,7 @@ hide:
     - footer
 ---
 
-# :material-code-braces: Basics { .green }
+# :material-code-braces: Basics { .lgreen }
 
 ## Data types
 
