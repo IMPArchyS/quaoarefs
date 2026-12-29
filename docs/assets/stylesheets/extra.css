@@ -48,6 +48,7 @@
     --heading-lgreen: #7decad;
     --heading-blue: #6f9fe0;
     --heading-purple: #b389e0;
+    --heading-lpurple: #cb9bff;
     --heading-pink: #e077ac;
     --heading-red: #ec706c;
     --heading-primary: var(--md-primary-fg-color);
@@ -81,6 +82,9 @@
     }
     &.purple {
         color: var(--heading-purple);
+    }
+    &.lpurple {
+        color: var(--heading-lpurple);
     }
     &.pink {
         color: var(--heading-pink);

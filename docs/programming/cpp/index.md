@@ -16,7 +16,7 @@ hide:
 
 <strong> [:material-code-braces: Basics](basics.md)</strong>
 
-<strong> [:material-puzzle-plus-outline: C++17](c++17.md)</strong>
+<strong> [:material-puzzle-plus-outline: C++17](cpp17.md)</strong>
 
 <strong> [:material-shape-outline: OOP](oop.md)</strong>
 

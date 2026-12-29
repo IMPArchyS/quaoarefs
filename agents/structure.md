@@ -22,7 +22,9 @@ docs/                   everything published
     mkdocs/             single page: MkDocs commands and links
     programming/        one folder per language
         index.md
-        rust/           index, basics (empty), cargo, vscode
+        cpp/            "C++" in the sidebar, set by its .nav.yml
+        csharp/         "C#" in the sidebar, set by its .nav.yml
+        rust/
 overrides/              theme custom_dir, not published as files
     .icons/custom/      the user's own SVG icons, see conventions.md
 AGENTS.md, CLAUDE.md    agent instructions (CLAUDE.md only imports AGENTS.md)
@@ -37,4 +39,4 @@ agents/                 agent context, not published
 - A folder containing only `index.md` appears as a plain link with no arrow. `docs/mkdocs/` uses this.
 - `docs/.nav.yml` fixes the top-level order. Its last entry, `glob: "*"`, appends any new top-level folder. `ignore_no_matches` stops it warning when there is nothing to append.
 
-The link lists inside `programming/index.md` and `programming/rust/index.md` are written by hand and are not generated.
+The link lists inside `programming/index.md` and each language's `index.md` are written by hand and are not generated.
