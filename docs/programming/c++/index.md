@@ -6,4 +6,4 @@ hide:
 
 # :simple-cplusplus: C++ { .green }
 
-<strong> :material-code-braces: [Basics](basics.md)</strong>
+<strong> [:material-code-braces: Basics](basics.md)</strong>

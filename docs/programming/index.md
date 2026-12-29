@@ -5,5 +5,5 @@ hide:
 
 # Programming
 
-[Rust](rust/index.md)<br>
-[C++](cpp/index.md)<br>
+[:simple-rust: Rust](rust/index.md)<br>
+[:simple-cplusplus: C++](c++/index.md)<br>
