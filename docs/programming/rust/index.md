@@ -20,6 +20,8 @@ hide:
 
 <strong> [:material-package-variant-closed: Cargo](cargo.md)</strong>
 
+<strong> [:material-ampersand: Ownership](ownership.md)</strong>
+
 <strong> [:octicons-vscode-16: VSCode](vscode.md)</strong>
 
 ### :material-book-outline: Literature { .lbrown }
